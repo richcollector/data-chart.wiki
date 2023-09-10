@@ -10,4 +10,4 @@
 
 - [[사전 설정|사전 설정]]
 - [[React vs Next.js]|React vs Next.js]]
-- [[다양한 chart 라이브러리|ER-다이어그램]]
+- [[다양한 chart 라이브러리|chart 라이브러리]]
