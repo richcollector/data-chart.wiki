@@ -8,6 +8,6 @@
 
 ## 💾 사전조사 내용
 
-- [[사전 설정|사전 설정]]
-- [[React vs Next.js vs vite|React vs Next.js vs vite]]
-- [[다양한 chart 라이브러리|다양한 chart 라이브러리]]
+- [[🎠 사전 설정|사전 설정]]
+- [[👌 React vs Next.js vs vite|React vs Next.js vs vite]]
+- [[🎊 다양한 chart 라이브러리|다양한 chart 라이브러리]]
