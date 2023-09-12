@@ -12,7 +12,7 @@
 - 같이 사용하려면, chart.js만을 사용해야 하는 내용이 많았는데, 그러면 이점이 많이 사라져서 다른 라이브러리를 선택하게 되었습니다.
 - 참고한 공식 홈페이지 [chart.js](https://www.chartjs.org/) / [react-chartjs-2](https://react-chartjs-2.js.org/examples/)
 
-## Nivo <img src="https://img.shields.io/badge/Vite -%23FF4154" />
+## Nivo <img src="https://img.shields.io/badge/Nivo-%23FF4154" />
 
 - 큼직하고 눈이 돌아가는 화려한 UI가 돋보였던 라이브러리로, 제일 먼저 사용하게 되었습니다.
 - 하지만, 기능 구현에 필요한 `Multitype charts`가 되지 않았다는 점!!!
