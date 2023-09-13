@@ -26,3 +26,4 @@
   - [사전 설정](https://github.com/richcollector/data-chart/wiki/%EC%82%AC%EC%A0%84-%EC%84%A4%EC%A0%95)
 - Test 코드로 버튼이 작동해야 CI/CD를 할 수 있게 했어요.
   - Jest와 Jest-Dom을 이용하여, button 클릭 시 행동들을 테스트하여 작동하지 않으면 CI/CD 배포를 하지 못하게 하였습니다.
+  - [Test 코드의 작성](https://github.com/richcollector/data-chart/wiki/Test-%EC%BD%94%EB%93%9C%EC%9D%98-%EC%9E%91%EC%84%B1)
